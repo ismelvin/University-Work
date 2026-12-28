@@ -1,0 +1,16 @@
+Version: 1.0
+ProjectId: bda126b6-0b70-4752-8249-ffa3cd839b01
+
+RestoreWorkspace: Default
+SaveWorkspace: Default
+AlwaysSaveHistory: Default
+
+EnableCodeIndexing: Yes
+UseSpacesForTab: Yes
+NumSpacesForTab: 2
+Encoding: UTF-8
+
+RnwWeave: Sweave
+LaTeX: pdfLaTeX
+
+ProjectName: Case_Study_Gruppe_14
